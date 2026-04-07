@@ -1,4 +1,4 @@
-name: CI/CD Deploy for ai prediction applications
+name: CI/CD Deploy for ai prediction app
 
 on:
   push:
